@@ -48,7 +48,11 @@ class AppFixtures extends Fixture
     private function getParkingsData()
     {
         // todo = [title, completed];
-        yield ['parking test'];
+        yield [1,'parking test'];
+        yield [2,'parking trotinettes'];
+        yield [3,'parking vélos'];
+        yield [4,'parking vélos electriques'];
+        yield [5,'parking trotinettes electriques'];
 
         
     }
